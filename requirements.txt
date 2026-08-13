@@ -1,0 +1,11 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-socketio[asyncio_client]==5.12.1
+python-engineio==4.11.2
+passlib[bcrypt]==1.7.4
+python-jose[cryptography]==3.3.0
+aiosqlite==0.20.0
+pydantic==2.10.4
+flet>=0.25.0
+httpx==0.28.1
+bcrypt==4.2.1

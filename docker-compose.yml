@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  msn-server:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - SECRET_KEY=msn-revival-change-me-in-production
+      - DB_PATH=/data/msn.db
+    volumes:
+      - msn_data:/data
+    restart: unless-stopped
+
+volumes:
+  msn_data:
